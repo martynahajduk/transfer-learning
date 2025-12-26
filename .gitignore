@@ -3,3 +3,5 @@
 /.venv/
 /data/
 /dataset/*
+/saved_models/*
+/runs/*
