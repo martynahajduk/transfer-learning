@@ -5,3 +5,6 @@
 /dataset/*
 /saved_models/*
 /runs/*
+
+*.pkl
+checkpoint_*.pkl
